@@ -17,3 +17,7 @@ The traditional Tikkun Korim places the 'Chumash' text on the right and the 'Tor
 **Comments about Tikun Korim, Torah:**
 
 * [tikkun-repo@shafeh.org](mailto:tikkun-repo@shafeh.org)
+
+---
+
+**This reader has moved to [tikkunkorim.com](https://tikkunkorim.com/).** `index.html` now sends visitors there; GitHub Pages can't send a 301, so it uses a meta refresh, a script redirect and a canonical link. The old reader's files stay in the repo.
